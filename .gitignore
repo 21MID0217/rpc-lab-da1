@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+Screenshots/
+*.png
+*.jpg
+*.csv
+desktop.ini
+ss/
