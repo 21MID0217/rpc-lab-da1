@@ -15,3 +15,7 @@ The server raises a TypeError if:
 
 ## Result
 RPC calls succeed with valid data and fail safely with incorrect types.
+
+## Branch Submission Note
+
+This commit exists on the `rpc-marshalling-objects` branch to enable pull request creation as required by Lab DA-1.
